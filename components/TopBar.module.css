@@ -1,0 +1,45 @@
+.topBar {
+    background: #0f172a;
+    /* Dark slate */
+    color: #f8fafc;
+    padding: 0.5rem 0;
+    font-size: 0.875rem;
+    z-index: 51;
+    position: relative;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contactInfo {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.item:hover {
+    color: #ffffff;
+}
+
+.socials {
+    display: flex;
+    gap: 1rem;
+}
+
+@media (max-width: 768px) {
+    .topBar {
+        display: none;
+        /* Hide on mobile often, or stack */
+    }
+}
